@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "_comment_hierarchy": "APP2 レベルの settings.json — 識別子: APP2_SETTINGS",
+  "env": {
+    "HIERARCHY_LEVEL": "app2",
+    "HIERARCHY_SETTINGS_SOURCE": "APP2_SETTINGS",
+    "HIERARCHY_APP2": "true"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(grep:*)"
+    ]
+  }
+}

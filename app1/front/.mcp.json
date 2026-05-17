@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "hierarchy-app1-front": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/hiro/repo/github.com/mokemoko/claude-hierarchy-experiment/app1/front"
+      ],
+      "env": {
+        "MCP_HIERARCHY_SOURCE": "APP1_FRONT_MCP"
+      }
+    }
+  }
+}

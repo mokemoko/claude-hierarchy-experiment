@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "hierarchy-root": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/hiro/repo/github.com/mokemoko/claude-hierarchy-experiment"
+      ],
+      "env": {
+        "MCP_HIERARCHY_SOURCE": "ROOT_MCP"
+      }
+    }
+  }
+}
